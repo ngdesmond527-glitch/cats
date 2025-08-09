@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cat Swipe App</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fffbea;
+
+  flex-direction: column;
+}
+
+
+
+@media screen and (max-width: 900px) {
+  ul.medianav {
+    flex-direction: column;
+    align-items: stretch; /* Make each item take full width */
+  }
+  
+  .menu-right {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  ul.medianav li,
+  ul.medianav li a,
+  ul.medianav li button {
+    width: 100%;
+    text-align: center;
+  }
+  .logout-btn1{
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* Make each link fill its row */
+  ul.medianav li a {
+    display: block;
+    width: 100%;
+    text-align: center; 
+    
+  }
+  
+          
+   .main-container {
+    display: flex;
+    flex-direction: column; /* Stack vertically */
+    align-items: center;
+  }
+
+  /* Make the card container full width */
+ #app {
+    width: 100%;
+  }
+
+  .summary-box.like-summary {
+    order: 2;
+    width: 100%;
+  }
+
+  .summary-box.dislike-summary {
+    order: 3;
+    width: 100%;
+  }
+    }
+  </style>
+</head>
+
+<body>
+
+   <ul class="medianav">
+<li class="logo"><a href="index.html">CatSwipe</a></li>
+
+
+<div class="menu-right">
+  
+    <li class="Ex1"><a href="#">Ex1</a></li>
+   <li class="Ex2"><a href="#">Ex2</a></li>
+<li class="Ex3"><a href="#">Ex3</a></li>
+
+         <!-- User Profile -->
+  <li class="use">
+    <a href="#">
+      <span style="margin-left:5px;">User</span>
+    </a>
+  </li>
+      <!-- Logout Button -->
+  <li class="logout-btn1">
+  <button id="logout-btn">Logout</button>
+</li>
+    </div>
+
+  </ul>
+
+  <div class="main-container">
+
+<!-- Card Swiper Center -->
+    <div id="app">
+      <h1>🐱 CatSwipe</h1>
+      <hr>
+      <div id="card-container"></div>
+       <br>
+      <button id="restart-btn">Restart</button>
+    </div>
+
+ <div class="summary-box-container">
+           <div class="summary-box">
+      <div class="summary-header">
+      <h2 style="text-align: center;">You disliked <span id="disliked-count">0</span> cats!</h2>
+      <button id="toggle-disliked">Show/Hide</button>
+    </div>
+      <br>
+      <div id="disliked-cats-container" class="hidden">
+        <br>
+        <div id="disliked-cats"></div>
+      </div>
+    </div>
+    <br>
+    <div class="summary-box">
+      <div class="summary-header">
+      <h2 >You liked <span id="like-count">0</span> cats!</h2>
+      <button id="toggle-liked"> Show/Hide </button>
+     </div>
+     <br>
+      <div id="liked-cats-container" class="hidden">
+        <br>
+        <div id="liked-cats"></div>
+      </div>
+      </div>
+      
+</div>
+    
+
+  </div>
+  
+
+  <script src="https://hammerjs.github.io/dist/hammer.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

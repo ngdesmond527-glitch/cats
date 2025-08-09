@@ -1,0 +1,214 @@
+#app {
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+    vertical-align:middle;
+   text-align: center;
+
+}
+
+#card-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  /* overflow: hidden; */
+}
+
+.cat-card {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  border-radius:20px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* #summary {
+    margin-top: 20px;
+}*/
+
+#summary.hidden {
+  display: none;
+} 
+
+#liked-cats img {
+  width: 100px;
+  height: 100px;
+  margin: 5px;
+  object-fit: cover;
+  border-radius: 10px;
+
+}
+
+#disliked-cats img {
+  width: 100px;
+  height: 100px;
+  margin: 5px;
+  object-fit: cover;
+  border-radius: 10px;
+
+}
+
+.spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #ffcc00;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 40px auto;
+}
+
+#loading-spinner.hidden {
+  display: none;
+}
+
+#restart-btn{
+  transition: background-color 0.2s ease;
+   width: 50%;
+  padding: 10px 20px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+ 
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.afterswiper {
+   position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1000;
+}
+.hidden {
+  display: none;
+}
+
+#toggle-liked,
+#toggle-disliked {
+  transition: background-color 0.2s ease;
+  padding: 10px 20px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+ /* width: 100%; */
+}
+
+#toggle-liked:hover,
+#toggle-disliked:hover,
+#restart-btn:hover {
+  background-color: #d4d4d4;
+}
+/* navigation */
+ ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 1px;
+      overflow: hidden;
+      background-color: #333;
+    }
+
+    li {
+      float: right;
+      vertical-align:middle;
+    }
+
+    li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 16px 35px;
+      text-decoration: none;
+      
+    }
+
+ 
+
+    /* Optionally make a brand/logo on the left */
+    .logo {
+      float: left;
+      font-weight: bold;
+      color: white;
+      font-size: 18px;
+      padding: 14px 16px;
+    }
+    .logout-btn1, .use, .Ex1, .Ex2,.Ex3{
+      padding: 14px 16px;
+       
+    }
+    .menu-right {
+  display: flex;
+  gap: 10px;
+}
+ul.medianav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+    #logout-btn {
+  transition: background-color 0.2s ease;
+  /* vertical-align:middle; */
+  justify-content: center;
+  text-align: center;
+  padding: 10px 20px;
+  background-color: #ffcc00;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+   margin: 8px;
+}
+
+#logout-btn:hover {
+  background-color: #e60000;
+}
+
+   .main-container {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+      gap: 1rem;
+    }
+
+    .summary-box {
+      width: 90%;
+      background-color: #fff2cc;
+      padding: 1rem;
+      border-radius: 10px;
+      flex: 1;
+      
+    }
+    .summary-box-container{
+      
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+    }
+
+      h1 {
+      text-align: center;
+    }
+
+    .summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-header h2 {
+  margin: 0;
+}
